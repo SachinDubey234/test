@@ -1,0 +1,295 @@
+{
+  "package": "Solstice-Shift-Godot-Project",
+  "release": "AI Vice Community: one prompt, two AI models, one 2D shapeshifting endless runner in Godot (Gemini 4 Carbon and Claude Fable 5.2), built 2026-11-11",
+  "license": "Creator terms (AI Vice Community)",
+  "model": "Google Gemini 4 Carbon (reasoning High), Antigravity IDE (Turbo mode)",
+  "engine": "Godot 4 (GDScript, 2D)",
+  "state": "after the follow-up prompt; the first build was overwritten and is not included",
+  "files": [
+    {
+      "path": "solstice_shift/project.godot",
+      "role": "Godot project settings",
+      "bytes": 999,
+      "sha256": "b9d215b05f84a2b410bb5e33258f87ebcdb78fb06a87e8a0b76fef4a88cf2131"
+    },
+    {
+      "path": "solstice_shift/scenes/main.tscn",
+      "role": "Main scene",
+      "bytes": 177,
+      "sha256": "b873541a752a6323843eaa029db43757782b696cc0734d148958e57a0a0c1984"
+    },
+    {
+      "path": "solstice_shift/scripts/audio_engine.gd",
+      "role": "GDScript source written by the model",
+      "bytes": 15038,
+      "sha256": "f5a9d9b1a1bcbbc721a4a81f800f1a3b42909ceaeedcbeea17959f0828a521e1"
+    },
+    {
+      "path": "solstice_shift/scripts/audio_engine.gd.uid",
+      "role": "Godot resource ID file (written by the editor)",
+      "bytes": 20,
+      "sha256": "b40103285f7719759b08b336cd45122137166c974e3976c56fc878cd3d1869db"
+    },
+    {
+      "path": "solstice_shift/scripts/chunk_builder.gd",
+      "role": "GDScript source written by the model",
+      "bytes": 39024,
+      "sha256": "d864b51ae2bfb7e2441d7f81d38396126a9cf200d78e33e2cd6d747efe3f2b31"
+    },
+    {
+      "path": "solstice_shift/scripts/chunk_builder.gd.uid",
+      "role": "Godot resource ID file (written by the editor)",
+      "bytes": 20,
+      "sha256": "279fdfa08fb882ada595461d2d95b5e3fd4d8731c4489136a37d38b1d7270b2f"
+    },
+    {
+      "path": "solstice_shift/scripts/game_world.gd",
+      "role": "GDScript source written by the model",
+      "bytes": 20030,
+      "sha256": "dd08df40a3480a441aa722a93b79dc899c115d5ed2f0e8afe0d409e4a959433d"
+    },
+    {
+      "path": "solstice_shift/scripts/game_world.gd.uid",
+      "role": "Godot resource ID file (written by the editor)",
+      "bytes": 20,
+      "sha256": "e1b7dea3c698923124581e246d67cee1f2574cada82c0f56ad83c50fdacd1a4b"
+    },
+    {
+      "path": "solstice_shift/scripts/hud_controller.gd",
+      "role": "GDScript source written by the model",
+      "bytes": 22735,
+      "sha256": "50186389fdb155682207a2f4242a68904c51223100a0467fd56ee3ec61f2369b"
+    },
+    {
+      "path": "solstice_shift/scripts/hud_controller.gd.uid",
+      "role": "Godot resource ID file (written by the editor)",
+      "bytes": 20,
+      "sha256": "e1e8614d716d746b7df51948f147ae61193762a2d1feaaf7507759794a0da536"
+    },
+    {
+      "path": "solstice_shift/scripts/parallax_backdrop.gd",
+      "role": "GDScript source written by the model",
+      "bytes": 12024,
+      "sha256": "4bd3e4dfb724ccd26c5d06c69c830913fc55a2b4b95de78d65423f28c09d73e2"
+    },
+    {
+      "path": "solstice_shift/scripts/parallax_backdrop.gd.uid",
+      "role": "Godot resource ID file (written by the editor)",
+      "bytes": 19,
+      "sha256": "1d3a37728850546f13bc8345e6ceb0ebc49b422a5942b559ab9e4a6dd279ca83"
+    },
+    {
+      "path": "solstice_shift/scripts/player_controller.gd",
+      "role": "GDScript source written by the model",
+      "bytes": 23231,
+      "sha256": "051a6e7ab79e98c180198bf7b62a95aa59ecfdfd90e54e314502209ce354f5e9"
+    },
+    {
+      "path": "solstice_shift/scripts/player_controller.gd.uid",
+      "role": "Godot resource ID file (written by the editor)",
+      "bytes": 19,
+      "sha256": "64ec7c4a0060e4defd38cd42b1eebbedb405153690032b1774e5f5f1abbf1314"
+    },
+    {
+      "path": "solstice_shift/scripts/player_renderer.gd",
+      "role": "GDScript source written by the model",
+      "bytes": 46789,
+      "sha256": "a715184f3f602cc89cd4e209493b4fdef4a5fc1d7923a62278638b3838ca3e0c"
+    },
+    {
+      "path": "solstice_shift/scripts/player_renderer.gd.uid",
+      "role": "Godot resource ID file (written by the editor)",
+      "bytes": 19,
+      "sha256": "cc6d3bb3288131ca56e45b19f4b347934f9c3214a08f056512fd2c941843f1d7"
+    },
+    {
+      "path": "solstice_shift/scripts/procedural_textures.gd",
+      "role": "GDScript source written by the model",
+      "bytes": 2608,
+      "sha256": "6522cb6f312280c656c8131e81f3a3ab3c4e8ec8afa5dc0f9dcac7e64bb98b14"
+    },
+    {
+      "path": "solstice_shift/scripts/procedural_textures.gd.uid",
+      "role": "Godot resource ID file (written by the editor)",
+      "bytes": 19,
+      "sha256": "0df0f36632191b996b5a9a739c9aefa3cc61f75b70b6f13efd71d512826e2897"
+    },
+    {
+      "path": "solstice_shift/scripts/save_manager.gd",
+      "role": "GDScript source written by the model",
+      "bytes": 6374,
+      "sha256": "062182ea193d3c899f66637ddd4b357ea6d253b36ad0243ce67e23a77a79a0ff"
+    },
+    {
+      "path": "solstice_shift/scripts/save_manager.gd.uid",
+      "role": "Godot resource ID file (written by the editor)",
+      "bytes": 20,
+      "sha256": "9d0f41029c65bc49cde5c9a6e0f454cba5a4ce79bd6d8be3beae71140c8bbe23"
+    },
+    {
+      "path": "solstice_shift/scripts/verlet_ribbon.gd",
+      "role": "GDScript source written by the model",
+      "bytes": 5166,
+      "sha256": "47e38cf7c94174ab045837683ffa617b217124f832fab2ff4088e13e601fec83"
+    },
+    {
+      "path": "solstice_shift/scripts/verlet_ribbon.gd.uid",
+      "role": "Godot resource ID file (written by the editor)",
+      "bytes": 19,
+      "sha256": "f4cbf359eebbc0197f69a00c213ca26e6cca2aa71507c9dc4e2a0978b4bd8432"
+    },
+    {
+      "path": "solstice_shift/scripts/vfx_manager.gd",
+      "role": "GDScript source written by the model",
+      "bytes": 9511,
+      "sha256": "0e0970b284d1b63163ee9e97ff1a7c1d1f9e0f1dcda6aac6cb09f96d19d9741e"
+    },
+    {
+      "path": "solstice_shift/scripts/vfx_manager.gd.uid",
+      "role": "Godot resource ID file (written by the editor)",
+      "bytes": 19,
+      "sha256": "5f1e9afb40242ee5740d20575cf91a62bfe19e9610a40bd15f4caed34f55710e"
+    },
+    {
+      "path": "solstice_shift/shaders/character_glow.gdshader",
+      "role": "Shader source written by the model",
+      "bytes": 2404,
+      "sha256": "a259b50395529b038d5437ea679501e5a6ceaa481e0ebe87aa576dbc701d9bcf"
+    },
+    {
+      "path": "solstice_shift/shaders/screen_fx.gdshader",
+      "role": "Shader source written by the model",
+      "bytes": 1889,
+      "sha256": "baf3e60a5453a55b608d4196cb851aabb076e512b5bdd62a00da6410ba72536c"
+    },
+    {
+      "path": "solstice_shift/shaders/screen_fx.gdshader.uid",
+      "role": "Godot resource ID file (written by the editor)",
+      "bytes": 18,
+      "sha256": "2d813b92dbeca1cac5da2290c119537f67de24b6fa5487d96220f51688672180"
+    },
+    {
+      "path": "solstice_shift/shaders/sky_atmosphere.gdshader",
+      "role": "Shader source written by the model",
+      "bytes": 3749,
+      "sha256": "3d752c3891c3ee636be3e4efdebd6e9b4085190f339a8f2181074d1caf9d98b2"
+    },
+    {
+      "path": "solstice_shift/shaders/sky_atmosphere.gdshader.uid",
+      "role": "Godot resource ID file (written by the editor)",
+      "bytes": 19,
+      "sha256": "5f49587eaf44ceef268fdbd56f513d7c35224152c085186bfde18149a622dc68"
+    },
+    {
+      "path": "solstice_shift/shaders/waterfall_beam.gdshader",
+      "role": "Shader source written by the model",
+      "bytes": 1199,
+      "sha256": "a3cfc08fa0f18369a919ea9a54d78136b8054966675d81ce280984699e1830ea"
+    },
+    {
+      "path": "solstice_shift/shaders/waterfall_beam.gdshader.uid",
+      "role": "Godot resource ID file (written by the editor)",
+      "bytes": 20,
+      "sha256": "983ed2eb0916931076f412712ad52b13376c89e78fa034c7d06acf62af3ddff8"
+    },
+    {
+      "path": "Reports/walkthrough.md",
+      "role": "The model's illustrated walkthrough (post-follow-up version), privacy-edited",
+      "privacy_edited": true,
+      "original_sha256": "dab0947cf59ab56dd22e4669fbd9090d19c141ea69c27fcbd2f96f1bc6b7bc4e",
+      "privacy_edit": "file links into the project folder (absolute, with the user name) now point to the project copy in this download; image paths into the IDE session folder (user name and session ID) now point to Reports/screenshots/",
+      "bytes": 4805,
+      "sha256": "f0ad0279009a92a0ddeedbf4031dfa089c9cd8d84025eace41d2a7c5bf675ef5"
+    },
+    {
+      "path": "Reports/final-report-first-build.md",
+      "role": "The model's closing report for the first build (time, tokens, cost), privacy-edited",
+      "privacy_edited": true,
+      "original_sha256": "129bd88a7515260f60d1dd953d91fa6236fe9c69b219ff7d8f14839230b5d337",
+      "privacy_edit": "file links into the project folder (absolute, with the user name) now point to the project copy in this download; links into the IDE session folder (user name and session ID) now point to the copy next to this file; project path in the launch command (absolute, with the user name) is now /path/to/solstice_shift",
+      "bytes": 6437,
+      "sha256": "7c01eb36597a9104fa8f9fbccd6e8bc42292b385ab3f19ae9a4925448de52b40"
+    },
+    {
+      "path": "Reports/final-report-follow-up.md",
+      "role": "The model's closing message after the follow-up prompt, privacy-edited",
+      "privacy_edited": true,
+      "original_sha256": "b1c4bb4ce98064b4f873ab8e7b836463e492badd443480f4ec08e43f744a777c",
+      "privacy_edit": "file links into the project folder (absolute, with the user name) now point to the project copy in this download; image paths into the IDE session folder (user name and session ID) now point to Reports/screenshots/; links into the IDE session folder (user name and session ID) now point to the copy next to this file; project path in the launch command (absolute, with the user name) is now /path/to/solstice_shift",
+      "bytes": 1546,
+      "sha256": "a47796cfa6864fa5f52de9831387a2527d40ac0ef00dd66bd0e3e9c8f4c2db2e"
+    },
+    {
+      "path": "Reports/screenshots/01_title_overlook.png",
+      "role": "Screenshot captured by the model's own automated playtest of this build (unchanged)",
+      "bytes": 1334832,
+      "sha256": "dbbfe6d358e1a69c61e8f54d841cfd99661e0328f392c7076c270191897b6fde"
+    },
+    {
+      "path": "Reports/screenshots/02_strider_sprint.png",
+      "role": "Screenshot captured by the model's own automated playtest of this build (unchanged)",
+      "bytes": 1436777,
+      "sha256": "7039055050308b3e44471af57cf6804564698ef3f4498c59227dbff50bfc0f5e"
+    },
+    {
+      "path": "Reports/screenshots/03_zephyr_updraft.png",
+      "role": "Screenshot captured by the model's own automated playtest of this build (unchanged)",
+      "bytes": 1575747,
+      "sha256": "58a634bc4d0055e0e21719abbf5a95e09a1968f13c63e4a631dadd5d3983e59a"
+    },
+    {
+      "path": "Reports/screenshots/04_bastion_shatter.png",
+      "role": "Screenshot captured by the model's own automated playtest of this build (unchanged)",
+      "bytes": 1929455,
+      "sha256": "ad08e529313244ca5a82dee5d7ab87079f4128c9a7894581e87429790af594f3"
+    },
+    {
+      "path": "Reports/screenshots/04a_pangolin_roll.png",
+      "role": "Screenshot captured by the model's own automated playtest of this build (unchanged)",
+      "bytes": 1424856,
+      "sha256": "cabaaa0ad6ac5f17938775e50fd44faed669f97bdd6b80c90e0bb3eec6318c84"
+    },
+    {
+      "path": "Reports/screenshots/05_biome2_prism.png",
+      "role": "Screenshot captured by the model's own automated playtest of this build (unchanged)",
+      "bytes": 1624541,
+      "sha256": "206451062e32d6facab886131a75434ab8675eb1dcd3ef669a290e56980c04be"
+    },
+    {
+      "path": "Reports/screenshots/06_biome3_citadel.png",
+      "role": "Screenshot captured by the model's own automated playtest of this build (unchanged)",
+      "bytes": 1837703,
+      "sha256": "9f53d4465e8d4374370f2ebde9d91a63d191a88b870e3ed2ed45295ba83ebccd"
+    },
+    {
+      "path": "Reports/screenshots/07_biome4_astral.png",
+      "role": "Screenshot captured by the model's own automated playtest of this build (unchanged)",
+      "bytes": 1783520,
+      "sha256": "9d30e7551eb87a13ba5ce6f23a06a6b4e84864d8130009235c65d186e6c039de"
+    },
+    {
+      "path": "Reports/screenshots/08_summary_screen.png",
+      "role": "Screenshot captured by the model's own automated playtest of this build (unchanged)",
+      "bytes": 1283455,
+      "sha256": "dd3b0d2cbf88351be04450b7eb5c18d76a93b22f7ee0c1a0a2f85b916dcb2ffc"
+    },
+    {
+      "path": "Reports/screenshots/09_creatures_closeup.png",
+      "role": "Screenshot captured by the model's own automated playtest of this build (unchanged)",
+      "bytes": 668639,
+      "sha256": "487105eafa94f69e127aabfd52937aa4c377e4065cc7a2a8bb71a9b58d39cef7"
+    },
+    {
+      "path": "Reports/playtest_report.json",
+      "role": "Telemetry written by the model's own automated playtest of this build (unchanged)",
+      "bytes": 10199,
+      "sha256": "25ab2e8903254939c6b0644e55f6164efa97b8df7efbba24a5431c67c5a94981"
+    },
+    {
+      "path": "README.md",
+      "role": "Kit guide",
+      "bytes": 11210,
+      "sha256": "bebbafcf08cd67d10b92738516151873e78d5c06bbab3ca51980d90c4b5a8a4a"
+    }
+  ]
+}
